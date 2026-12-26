@@ -1,0 +1,41 @@
+ProductID,ProductName,Category,UnitCost,UnitPrice,SupplierID
+P001,Electronics Product 01,Electronics,195.3,279.31,SUP001
+P002,Home Product 02,Home & Kitchen,215.78,340.39,SUP002
+P003,Clothing Product 03,Clothing,30.79,53.45,SUP003
+P004,Sports Product 04,Sports,192.2,312.91,SUP004
+P005,Office Product 05,Office Supplies,39.0,56.03,SUP005
+P006,Electronics Product 06,Electronics,97.73,166.95,SUP006
+P007,Home Product 07,Home & Kitchen,163.82,270.13,SUP007
+P008,Clothing Product 08,Clothing,115.31,151.0,SUP008
+P009,Sports Product 09,Sports,142.21,172.98,SUP009
+P010,Office Product 10,Office Supplies,208.29,320.78,SUP010
+P011,Electronics Product 11,Electronics,191.46,264.61,SUP011
+P012,Home Product 12,Home & Kitchen,242.91,410.29,SUP012
+P013,Clothing Product 13,Clothing,196.37,253.5,SUP001
+P014,Sports Product 14,Sports,120.95,145.74,SUP002
+P015,Office Product 15,Office Supplies,45.34,71.15,SUP003
+P016,Electronics Product 16,Electronics,188.23,325.92,SUP004
+P017,Home Product 17,Home & Kitchen,86.85,120.82,SUP005
+P018,Clothing Product 18,Clothing,121.63,156.66,SUP006
+P019,Sports Product 19,Sports,39.44,57.23,SUP007
+P020,Office Product 20,Office Supplies,62.91,98.25,SUP008
+P021,Electronics Product 21,Electronics,113.79,188.28,SUP009
+P022,Home Product 22,Home & Kitchen,177.46,241.0,SUP010
+P023,Clothing Product 23,Clothing,209.41,343.16,SUP011
+P024,Sports Product 24,Sports,101.77,136.81,SUP012
+P025,Office Product 25,Office Supplies,173.16,218.12,SUP001
+P026,Electronics Product 26,Electronics,56.38,66.76,SUP002
+P027,Home Product 27,Home & Kitchen,198.44,309.36,SUP003
+P028,Clothing Product 28,Clothing,178.65,290.31,SUP004
+P029,Sports Product 29,Sports,119.06,179.09,SUP005
+P030,Office Product 30,Office Supplies,41.83,52.09,SUP006
+P031,Electronics Product 31,Electronics,169.75,245.89,SUP007
+P032,Home Product 32,Home & Kitchen,144.79,233.99,SUP008
+P033,Clothing Product 33,Clothing,161.6,241.68,SUP009
+P034,Sports Product 34,Sports,143.33,193.96,SUP010
+P035,Office Product 35,Office Supplies,15.46,22.09,SUP011
+P036,Electronics Product 36,Electronics,59.93,84.67,SUP012
+P037,Home Product 37,Home & Kitchen,214.52,281.74,SUP001
+P038,Clothing Product 38,Clothing,22.11,29.64,SUP002
+P039,Sports Product 39,Sports,79.05,123.1,SUP003
+P040,Office Product 40,Office Supplies,142.8,232.31,SUP004

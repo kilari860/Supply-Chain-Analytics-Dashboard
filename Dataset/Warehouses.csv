@@ -1,0 +1,6 @@
+WarehouseID,WarehouseName,Region
+WH01,Hyderabad DC,South
+WH02,Mumbai DC,West
+WH03,Delhi DC,North
+WH04,Bengaluru DC,south
+WH05,Kolkata DC,East
