@@ -44,11 +44,12 @@ The project uses a synthetic supply chain dataset containing seven tables:
 
 ## 📸 Dashboard Preview
 
+
 ### Executive Overview
-![Executive Overview](Screenshots/Executive_Overview.png)
+![Executive Overview](Screenshorts/Executive_Overview.png)
 
 ### Business Insights
-![Business Insights](Screenshots/Business_Insights.png)
+![Business Insights](Screenshorts/Business_Insights.png)
 
 ## 📁 Project Structure
 
